@@ -1,3 +1,5 @@
+// Лабораторная работа №3
+
 package app;
 
 import geometry2d.Figure;
